@@ -1,2 +1,2 @@
-# Personal-Projects
-This repository contains personal projects covering sectors such as Finance, Supply chain, IT, Health
+# Short Run Persistence on Austrian Banks
+This is a study conducted over banks in Austria to find out the efficiency.
